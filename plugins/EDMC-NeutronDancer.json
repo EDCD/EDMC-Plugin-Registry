@@ -13,7 +13,7 @@
     "pluginLastTestedEDMC": "6.1.2",
     "pluginRequirements": [],
     "pluginLicense": "MIT License",
-    "pluginIcon": "https://github.com/dwomble/EDMC-NeutronDancer/blob/master/assets/logo_alpha.png",
+    "pluginIcon": "https://raw.githubusercontent.com/dwomble/EDMC-NeutronDancer/refs/heads/master/assets/logo_alpha.png",
     "pluginVT": "https://www.virustotal.com/gui/file/fc63cb86d8fb28e96e441bd618f42c3b0010f1b6791732ff89b7243ffa425a0d",
     "pluginHash": "fc63cb86d8fb28e96e441bd618f42c3b0010f1b6791732ff89b7243ffa425a0d"
   }
