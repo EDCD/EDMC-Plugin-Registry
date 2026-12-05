@@ -48,7 +48,7 @@
     "pluginIcon": "https://raw.githubusercontent.com/aussig/BGS-Tally/refs/heads/develop/assets/logo_bgstally_100x67.png",
     "pluginVT": "https://www.virustotal.com/gui/url/89870149fb325d70c619888b902c8fcffce3db4450608d30028f18b9e3ea8dcd",
     "pluginHash": "2976378ab99165396f13983b1eb5789ac1bfa7a71096f4096bd0a097a17e00c4",
-    "pluginStars": "63"
+    "pluginStars": "65"
   },
   {
     "pluginName": "CarrierBoard",
@@ -124,7 +124,7 @@
     "pluginIcon": "",
     "pluginVT": "",
     "pluginHash": "dfc8d8233ba9f3d4357757e6d3f4a3fd52d1169cdb25a168af0ffe2e45dfa1dd",
-    "pluginStars": "49"
+    "pluginStars": "50"
   },
   {
     "pluginName": "EDMC-Engineering",
@@ -177,7 +177,7 @@
     "pluginLicense": "MIT License",
     "pluginVT": "https://www.virustotal.com/gui/file/1a321284fc3b28c25a97f18f5f470f13617fe4e7a5899376a9c8572ba1843094",
     "pluginHash": "1a321284fc3b28c25a97f18f5f470f13617fe4e7a5899376a9c8572ba1843094",
-    "pluginStars": "10"
+    "pluginStars": "11"
   },
   {
     "pluginName": "EDMC-LimpetTimer",
@@ -350,7 +350,7 @@
     "pluginIcon": "https://github.com/alby666/EDMC-PowerPlayProgress/blob/main/EDMC-PowerPlayProgres_logo.png",
     "pluginVT": "",
     "pluginHash": "1f15faa47a7c8521fffd24058cc583d57cbd054a43f7971d747255f9a2552e4c",
-    "pluginStars": "19"
+    "pluginStars": "20"
   },
   {
     "pluginName": "EDMC Screenshot Linux",
@@ -687,7 +687,7 @@
     "pluginIcon": "",
     "pluginVT": "",
     "pluginHash": "7d2051bd7f64cb62d7f50bb9d2f18e6f8f1669fca3664aca34386dd2be61861b",
-    "pluginStars": "52"
+    "pluginStars": "51"
   },
   {
     "pluginName": "RhinoSpotter",
@@ -712,7 +712,7 @@
     "pluginIcon": "",
     "pluginVT": "",
     "pluginHash": "289b5f2d3e974ea35edcd1ec5a163f5c079c3ca32304fed264452c028bfe95e3",
-    "pluginStars": "18"
+    "pluginStars": "19"
   },
   {
     "pluginName": "Salty",
