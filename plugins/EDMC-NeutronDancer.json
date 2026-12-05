@@ -1,19 +1,19 @@
   {
     "pluginName": "EDMC-NeutronDancer",
-    "pluginVer": "3.0.0",
-    "pluginZip": "https://github.com/dwomble/EDMC-NeutronDancer/releases/download/v3.0.0/EDMC-NeutronDancer.zip",
+    "pluginVer": "4.0.0",
+    "pluginZip": "https://github.com/dwomble/EDMC-NeutronDancer/releases/download/v4.0.0/EDMC-NeutronDancer.zip",
     "autoUpdateEnabled": true,
     "autoInstallEnabled": false,
     "pluginAuthors": ["dwomble"],
     "pluginMainLink": "https://github.com/dwomble/EDMC-NeutronDancer",
-    "pluginLastUpdate": "2026-11-09",
+    "pluginLastUpdate": "2026-12-04",
     "pluginDirName": "EDMC-NeutronDancer",
-    "pluginCategory": ["Navigation", "Exploration"],
-    "pluginDesc": "The easiest way to use Spansh' sophisticated Galaxy Plotter from within EDMC. Supports Galaxy, Neutron, Riches, Expressway, Trade, Tourist and Fleet Carrier routes. Plus IndyHost Neutron Plotter and a Boxel Surveyor. Includes overlay, hotkey, and chat command support along with jump statistics, cooldown timers, and refuel notifications.",
+    "pluginCategory": ["Navigation", "Exploration", "Engineering"],
+    "pluginDesc": "Neutron Dancer makes Spansh's Galaxy Plotter, the most capable route planner around, quick and easy to use from EDMC with your current ship's build, now including the Beam algorithm. New in v4: Safety Dancer, a fast neutron plotter that runs entirely on your PC, and Spansh Engineer Plotter with a per-ship planner with effects and material costs that plots Engineer routes through your unlocked engineers. It also handles most other Spansh routes, IndyHost's plotter and CSV imports. It tracks your progress and copies each next waypoint, all in a clean, theme-safe panel you can collapse and reorder among your plugins.",
     "pluginLastTestedEDMC": "6.1.2",
     "pluginRequirements": [],
     "pluginLicense": "MIT",
     "pluginIcon": "https://raw.githubusercontent.com/dwomble/EDMC-NeutronDancer/master/assets/logo_alpha.png",
-    "pluginVT": "https://www.virustotal.com/gui/file/0ae13fc2541cc28fecd8a42f0268d8542531cc597c51409f61cce17620bfaebc",
-    "pluginHash": "0ae13fc2541cc28fecd8a42f0268d8542531cc597c51409f61cce17620bfaebc"
+    "pluginVT": "https://www.virustotal.com/gui/file/e13df4358ef4c91bcf90025d5c990ce190f3ea1b554d7224d6c18042b58a71f6",
+    "pluginHash": "e13df4358ef4c91bcf90025d5c990ce190f3ea1b554d7224d6c18042b58a71f6"
   }
