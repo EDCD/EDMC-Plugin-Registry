@@ -8,7 +8,7 @@
     "pluginMainLink": "https://github.com/dwomble/EDMC-NeutronDancer",
     "pluginLastUpdate": "2026-12-04",
     "pluginDirName": "EDMC-NeutronDancer",
-    "pluginCategory": ["Navigation", "Exploration"],
+    "pluginCategory": ["Navigation", "Exploration", "Engineering"],
     "pluginDesc": "Neutron Dancer makes Spansh's Galaxy Plotter, the most capable route planner around, quick and easy to use from EDMC with your current ship's build, now including the Beam algorithm. New in v4: Safety Dancer, a fast neutron plotter that runs entirely on your PC, and Spansh Engineer Plotter with a per-ship planner with effects and material costs that plots Engineer routes through your unlocked engineers. It also handles most other Spansh routes, IndyHost's plotter and CSV imports. It tracks your progress and copies each next waypoint, all in a clean, theme-safe panel you can collapse and reorder among your plugins.",
     "pluginLastTestedEDMC": "6.1.2",
     "pluginRequirements": [],
