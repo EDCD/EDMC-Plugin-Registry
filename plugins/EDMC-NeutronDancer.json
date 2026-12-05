@@ -1,19 +1,19 @@
   {
     "pluginName": "EDMC-NeutronDancer",
-    "pluginVer": "3.0.0",
-    "pluginZip": "https://github.com/dwomble/EDMC-NeutronDancer/releases/download/v3.0.0/EDMC-NeutronDancer.zip",
+    "pluginVer": "4.0.0",
+    "pluginZip": "https://github.com/dwomble/EDMC-NeutronDancer/releases/download/v4.0.0/EDMC-NeutronDancer.zip",
     "autoUpdateEnabled": true,
     "autoInstallEnabled": false,
     "pluginAuthors": ["dwomble"],
     "pluginMainLink": "https://github.com/dwomble/EDMC-NeutronDancer",
-    "pluginLastUpdate": "2026-11-09",
+    "pluginLastUpdate": "2026-12-04",
     "pluginDirName": "EDMC-NeutronDancer",
     "pluginCategory": ["Navigation", "Exploration"],
-    "pluginDesc": "The easiest way to use Spansh' sophisticated Galaxy Plotter from within EDMC. Supports Galaxy, Neutron, Riches, Expressway, Trade, Tourist and Fleet Carrier routes. Plus IndyHost Neutron Plotter and a Boxel Surveyor. Includes overlay, hotkey, and chat command support along with jump statistics, cooldown timers, and refuel notifications.",
+    "pluginDesc": "Neutron Dancer makes neutron jumping easier by letting you plot any of a variety of Spansh (and some non-Spansh) routes, including the Galaxy route, directly from within EDMC; tracking progress along the route; and copying the next waypoint into your clipboard with a single click. It also directly supports most of the other Spansh routes and can work for almost any route by importing a CSV of the jumps.",
     "pluginLastTestedEDMC": "6.1.2",
     "pluginRequirements": [],
     "pluginLicense": "MIT",
     "pluginIcon": "https://raw.githubusercontent.com/dwomble/EDMC-NeutronDancer/master/assets/logo_alpha.png",
-    "pluginVT": "https://www.virustotal.com/gui/file/0ae13fc2541cc28fecd8a42f0268d8542531cc597c51409f61cce17620bfaebc",
-    "pluginHash": "0ae13fc2541cc28fecd8a42f0268d8542531cc597c51409f61cce17620bfaebc"
+    "pluginVT": "https://www.virustotal.com/gui/file/e13df4358ef4c91bcf90025d5c990ce190f3ea1b554d7224d6c18042b58a71f6",
+    "pluginHash": "e13df4358ef4c91bcf90025d5c990ce190f3ea1b554d7224d6c18042b58a71f6"
   }
