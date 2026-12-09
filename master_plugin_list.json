@@ -444,7 +444,7 @@
     "pluginIcon": "",
     "pluginVT": "",
     "pluginHash": "sha256:336325e49977b29220a3d8180d1f8f41232aecd28587f84a3104be2be0d31754",
-    "pluginStars": ""
+    "pluginStars": "1"
   },
   {
     "pluginName": "EDMCHotkeys",
@@ -471,7 +471,7 @@
     "pluginIcon": "",
     "pluginVT": "https://www.virustotal.com/gui/file-analysis/MThlNTY5YTI4N2Y3OGNhNDE3ZjIyZGFlNDE0MTFkZmY6MTc3MzEwODQ3Mg==",
     "pluginHash": "",
-    "pluginStars": ""
+    "pluginStars": "3"
   },
   {
     "pluginName": "EDMCModernOverlay",
@@ -500,7 +500,7 @@
     "pluginIcon": "https://raw.githubusercontent.com/SweetJonnySauce/EDMCModernOverlay/refs/heads/main/extras/EDMCModernOverlay.ico",
     "pluginVT": "https://github.com/SweetJonnySauce/EDMCModernOverlay/releases/download/0.9.0/vt-transparency.html",
     "pluginHash": "",
-    "pluginStars": ""
+    "pluginStars": "59"
   },
   {
     "pluginName": "GalaxyGPS",
@@ -526,7 +526,7 @@
     "pluginIcon": "",
     "pluginVT": "",
     "pluginHash": "47cf74f3f28f191ef54baf4134ac74b964bd177ada4722e4ad1af51fa0196900",
-    "pluginStars": ""
+    "pluginStars": "11"
   },
   {
     "pluginName": "ED Multitool",
@@ -554,7 +554,7 @@
     "pluginIcon": "https://raw.githubusercontent.com/Martin8O/ED-Multitool/main/EDMultitool/edmultitool/web/icon-192.png",
     "pluginVT": "https://www.virustotal.com/gui/url/be02562da823247162798f9dc99f1bd926d7a784204c788909b943730a05fe4f",
     "pluginHash": "d777c13a5875f00be4dda37778d71be7f8ea8e9e8e921ef492b53f8380ef3b50",
-    "pluginStars": ""
+    "pluginStars": "0"
   },
   {
     "pluginName": "EDPlanetNavigator",
@@ -582,7 +582,7 @@
     "pluginIcon": "",
     "pluginVT": "",
     "pluginHash": "77ea095c04b982ac367e333b8c3baef20d07e2d0814600509d826838bab59ba6",
-    "pluginStars": ""
+    "pluginStars": "4"
   },
   {
     "pluginName": "ED Recon (EDR)",
@@ -636,7 +636,7 @@
     "pluginHash": "6bf7745da89b095ad3c0a755a74e5563d41b001d59c75e0cccd785a9fdecf54e",
     "pluginIcon": "https://edspecbot.com/logo.png",
     "pluginVT": "",
-    "pluginStars": ""
+    "pluginStars": "0"
   },
   {
     "pluginName": "ExploData",
@@ -663,7 +663,7 @@
     "pluginIcon": "",
     "pluginVT": "",
     "pluginHash": "c43a11a9b56e534c419c2e799ae503deb17021d33aa288677b2d47fcd7ddd002",
-    "pluginStars": ""
+    "pluginStars": "13"
   },
   {
     "pluginName": "LandingPad",
@@ -688,7 +688,37 @@
     "pluginIcon": "",
     "pluginVT": "",
     "pluginHash": "7d2051bd7f64cb62d7f50bb9d2f18e6f8f1669fca3664aca34386dd2be61861b",
-    "pluginStars": ""
+    "pluginStars": "52"
+  },
+  {
+    "pluginName": "ModernOverlayVR",
+    "pluginVer": "0.1.0",
+    "pluginZip": "https://github.com/DbrStudio/ModernOverlayVR/releases/download/v0.1.0/ModernOverlayVR-v0.1.0.zip",
+    "autoUpdateEnabled": false,
+    "autoInstallEnabled": false,
+    "pluginAuthors": [
+      "DbrStudio"
+    ],
+    "pluginMainLink": "https://github.com/DbrStudio/ModernOverlayVR",
+    "pluginLastUpdate": "2026-11-26",
+    "pluginDirName": "ModernOverlayVR",
+    "pluginCategory": [
+      "Utility"
+    ],
+    "pluginDesc": "Displays EDMCModernOverlay output in Elite Dangerous VR on Linux using an OpenXR layer, with live controls for overlay position, size and curvature.",
+    "pluginLastTestedEDMC": "6.1.2",
+    "pluginRequirements": [
+      "Linux with a working native OpenXR loader and Vulkan VR setup for Elite Dangerous",
+      "EDMCModernOverlay 0.9.2",
+      "Host Python 3 with PySide6",
+      "CMake 3.18+, C++17 compiler, OpenXR and Vulkan development files, and nlohmann-json headers",
+      "Flatpak EDMC requires host renderer access via flatpak-spawn --host"
+    ],
+    "pluginLicense": "GPL-3.0-only",
+    "pluginIcon": "",
+    "pluginVT": "https://www.virustotal.com/gui/file/efeaa61ad917c09cfb2f9aa3d7d0fe1753506c0f205bb0625c82863c96b88801",
+    "pluginHash": "efeaa61ad917c09cfb2f9aa3d7d0fe1753506c0f205bb0625c82863c96b88801",
+    "pluginStars": "0"
   },
   {
     "pluginName": "RhinoSpotter",
@@ -713,7 +743,7 @@
     "pluginIcon": "",
     "pluginVT": "https://www.virustotal.com/gui/file/387206af2ea581ff50e57faa43c79d6370d3b06e12e410ad3f80969f30a198ff",
     "pluginHash": "387206af2ea581ff50e57faa43c79d6370d3b06e12e410ad3f80969f30a198ff",
-    "pluginStars": ""
+    "pluginStars": "19"
   },
   {
     "pluginName": "Salty",
@@ -740,7 +770,7 @@
     "pluginIcon": "",
     "pluginVT": "",
     "pluginHash": "",
-    "pluginStars": ""
+    "pluginStars": "0"
   },
   {
     "pluginName": "UpdateTD",
@@ -764,7 +794,7 @@
     "pluginIcon": "",
     "pluginVT": "",
     "pluginHash": "6c4ec8bc7f2c6d24dc0947200c4598af525e59c2b97b2a5b6d179d3cb2b31ba0",
-    "pluginStars": ""
+    "pluginStars": "7"
   },
   {
     "pluginName": "Cargo Manifest",
