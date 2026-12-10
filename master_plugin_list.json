@@ -277,28 +277,27 @@
   },
   {
     "pluginName": "EDMC-NeutronDancer",
-    "pluginVer": "4.0.0",
-    "pluginZip": "https://github.com/dwomble/EDMC-NeutronDancer/releases/download/v4.0.0/EDMC-NeutronDancer.zip",
+    "pluginVer": "3.0.0",
+    "pluginZip": "https://github.com/dwomble/EDMC-NeutronDancer/releases/download/v3.0.0/EDMC-NeutronDancer.zip",
     "autoUpdateEnabled": true,
     "autoInstallEnabled": false,
     "pluginAuthors": [
       "dwomble"
     ],
     "pluginMainLink": "https://github.com/dwomble/EDMC-NeutronDancer",
-    "pluginLastUpdate": "2026-12-04",
+    "pluginLastUpdate": "2026-11-09",
     "pluginDirName": "EDMC-NeutronDancer",
     "pluginCategory": [
       "Navigation",
-      "Exploration",
-      "Engineering"
+      "Exploration"
     ],
-    "pluginDesc": "Neutron Dancer makes Spansh's Galaxy Plotter, the most capable route planner around, quick and easy to use from EDMC with your current ship's build, now including the Beam algorithm. New in v4: Safety Dancer, a fast neutron plotter that runs entirely on your PC, and Spansh Engineer Plotter with a per-ship planner with effects and material costs that plots Engineer routes through your unlocked engineers. It also handles most other Spansh routes, IndyHost's plotter and CSV imports. It tracks your progress and copies each next waypoint, all in a clean, theme-safe panel you can collapse and reorder among your plugins.",
+    "pluginDesc": "The easiest way to use Spansh' sophisticated Galaxy Plotter from within EDMC. Supports Galaxy, Neutron, Riches, Expressway, Trade, Tourist and Fleet Carrier routes. Plus IndyHost Neutron Plotter and a Boxel Surveyor. Includes overlay, hotkey, and chat command support along with jump statistics, cooldown timers, and refuel notifications.",
     "pluginLastTestedEDMC": "6.1.2",
     "pluginRequirements": [],
     "pluginLicense": "MIT",
     "pluginIcon": "https://raw.githubusercontent.com/dwomble/EDMC-NeutronDancer/master/assets/logo_alpha.png",
-    "pluginVT": "https://www.virustotal.com/gui/file/e13df4358ef4c91bcf90025d5c990ce190f3ea1b554d7224d6c18042b58a71f6",
-    "pluginHash": "e13df4358ef4c91bcf90025d5c990ce190f3ea1b554d7224d6c18042b58a71f6",
+    "pluginVT": "https://www.virustotal.com/gui/file/0ae13fc2541cc28fecd8a42f0268d8542531cc597c51409f61cce17620bfaebc",
+    "pluginHash": "0ae13fc2541cc28fecd8a42f0268d8542531cc597c51409f61cce17620bfaebc",
     "pluginStars": "29"
   },
   {
@@ -422,20 +421,23 @@
   },
   {
     "pluginName": "EDMC-StreamHUD",
-    "pluginVer": "1.0.0",
-    "pluginZip": "https://github.com/NinurtaKalhu/EDMC-StreamHUD/releases/download/v1.0.0/EDMC-StreamHUD.zip",
+    "pluginVer": "2.0.0",
+    "pluginZip": "https://github.com/NinurtaKalhu/EDMC-StreamHUD/releases/download/v2.0/EDMC-StreamHUD.zip",
     "autoUpdateEnabled": false,
     "autoInstallEnabled": false,
     "pluginAuthors": [
       "Ninurta Kalhu"
     ],
     "pluginMainLink": "https://github.com/NinurtaKalhu/EDMC-StreamHUD",
-    "pluginLastUpdate": "2026-09-13",
+    "pluginLastUpdate": "2026-11-12",
     "pluginDirName": "EDMC-StreamHUD",
     "pluginCategory": [
       "Streaming",
       "Overlay",
-      "Exploration"
+      "Exploration",
+      "Combat",
+      "Trading",
+      "Other"
     ],
     "pluginDesc": "A customizable OBS overlay displaying live CMDR telemetry.",
     "pluginLastTestedEDMC": "6.1.2",
@@ -443,7 +445,7 @@
     "pluginLicense": "GPL-3.0-or-later",
     "pluginIcon": "",
     "pluginVT": "",
-    "pluginHash": "sha256:336325e49977b29220a3d8180d1f8f41232aecd28587f84a3104be2be0d31754",
+    "pluginHash": "sha256:43d6c45bef4473f4c687cd0200f75fb536f68c44a582777e7f496bfbedd7407f",
     "pluginStars": "1"
   },
   {
@@ -691,58 +693,28 @@
     "pluginStars": "52"
   },
   {
-    "pluginName": "ModernOverlayVR",
-    "pluginVer": "0.1.0",
-    "pluginZip": "https://github.com/DbrStudio/ModernOverlayVR/releases/download/v0.1.0/ModernOverlayVR-v0.1.0.zip",
-    "autoUpdateEnabled": false,
-    "autoInstallEnabled": false,
-    "pluginAuthors": [
-      "DbrStudio"
-    ],
-    "pluginMainLink": "https://github.com/DbrStudio/ModernOverlayVR",
-    "pluginLastUpdate": "2026-11-26",
-    "pluginDirName": "ModernOverlayVR",
-    "pluginCategory": [
-      "Utility"
-    ],
-    "pluginDesc": "Displays EDMCModernOverlay output in Elite Dangerous VR on Linux using an OpenXR layer, with live controls for overlay position, size and curvature.",
-    "pluginLastTestedEDMC": "6.1.2",
-    "pluginRequirements": [
-      "Linux with a working native OpenXR loader and Vulkan VR setup for Elite Dangerous",
-      "EDMCModernOverlay 0.9.2",
-      "Host Python 3 with PySide6",
-      "CMake 3.18+, C++17 compiler, OpenXR and Vulkan development files, and nlohmann-json headers",
-      "Flatpak EDMC requires host renderer access via flatpak-spawn --host"
-    ],
-    "pluginLicense": "GPL-3.0-only",
-    "pluginIcon": "",
-    "pluginVT": "https://www.virustotal.com/gui/file/efeaa61ad917c09cfb2f9aa3d7d0fe1753506c0f205bb0625c82863c96b88801",
-    "pluginHash": "efeaa61ad917c09cfb2f9aa3d7d0fe1753506c0f205bb0625c82863c96b88801",
-    "pluginStars": "0"
-  },
-  {
     "pluginName": "RhinoSpotter",
-    "pluginVer": "7.2.0",
-    "pluginZip": "https://github.com/Fumlop/EDRhinoSpotter/releases/download/v7.2.0/EDMC_RhinoSpotter-7.2.0.zip",
+    "pluginVer": "6.4.6",
+    "pluginZip": "https://github.com/Fumlop/EDRhinoSpotter/releases/download/v6.4.6/EDMC_RhinoSpotter-6.4.6.zip",
     "autoUpdateEnabled": false,
     "autoInstallEnabled": false,
     "pluginAuthors": [
       "Fumlop"
     ],
     "pluginMainLink": "https://github.com/Fumlop/EDRhinoSpotter",
-    "pluginLastUpdate": "2026-12-04",
+    "pluginLastUpdate": "2026-10-15",
     "pluginDirName": "RhinoSpotter",
     "pluginCategory": [
       "Exploration",
       "Utility"
     ],
     "pluginDesc": "Surface mining: which landable bodies in this system are worth prospecting, a minimap of the ground driven in the SRV with your bookmarks on it, and an arrow over the game that guides you back to them.",
-    "pluginLastTestedEDMC": "6.1.2",
+    "pluginLastTestedEDMC": "6.4.6",
     "pluginRequirements": [],
     "pluginLicense": "GPL-3.0-or-later",
     "pluginIcon": "",
-    "pluginVT": "https://www.virustotal.com/gui/file/387206af2ea581ff50e57faa43c79d6370d3b06e12e410ad3f80969f30a198ff",
-    "pluginHash": "387206af2ea581ff50e57faa43c79d6370d3b06e12e410ad3f80969f30a198ff",
+    "pluginVT": "",
+    "pluginHash": "289b5f2d3e974ea35edcd1ec5a163f5c079c3ca32304fed264452c028bfe95e3",
     "pluginStars": "19"
   },
   {
