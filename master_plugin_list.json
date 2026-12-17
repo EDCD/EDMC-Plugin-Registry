@@ -48,7 +48,7 @@
     "pluginIcon": "https://raw.githubusercontent.com/aussig/BGS-Tally/refs/heads/develop/assets/logo_bgstally_100x67.png",
     "pluginVT": "https://www.virustotal.com/gui/url/89870149fb325d70c619888b902c8fcffce3db4450608d30028f18b9e3ea8dcd",
     "pluginHash": "2976378ab99165396f13983b1eb5789ac1bfa7a71096f4096bd0a097a17e00c4",
-    "pluginStars": "65"
+    "pluginStars": "66"
   },
   {
     "pluginName": "CarrierBoard",
@@ -124,7 +124,7 @@
     "pluginIcon": "",
     "pluginVT": "",
     "pluginHash": "dfc8d8233ba9f3d4357757e6d3f4a3fd52d1169cdb25a168af0ffe2e45dfa1dd",
-    "pluginStars": "50"
+    "pluginStars": "51"
   },
   {
     "pluginName": "EDMC-Engineering",
@@ -177,7 +177,7 @@
     "pluginLicense": "MIT License",
     "pluginVT": "https://www.virustotal.com/gui/file/1a321284fc3b28c25a97f18f5f470f13617fe4e7a5899376a9c8572ba1843094",
     "pluginHash": "1a321284fc3b28c25a97f18f5f470f13617fe4e7a5899376a9c8572ba1843094",
-    "pluginStars": "11"
+    "pluginStars": "13"
   },
   {
     "pluginName": "EDMC-LimpetTimer",
@@ -299,7 +299,7 @@
     "pluginIcon": "https://raw.githubusercontent.com/dwomble/EDMC-NeutronDancer/master/assets/logo_alpha.png",
     "pluginVT": "https://www.virustotal.com/gui/file/e13df4358ef4c91bcf90025d5c990ce190f3ea1b554d7224d6c18042b58a71f6",
     "pluginHash": "e13df4358ef4c91bcf90025d5c990ce190f3ea1b554d7224d6c18042b58a71f6",
-    "pluginStars": "29"
+    "pluginStars": "30"
   },
   {
     "pluginName": "EDMC-Pioneer",
@@ -743,7 +743,7 @@
     "pluginIcon": "",
     "pluginVT": "https://www.virustotal.com/gui/file/387206af2ea581ff50e57faa43c79d6370d3b06e12e410ad3f80969f30a198ff",
     "pluginHash": "387206af2ea581ff50e57faa43c79d6370d3b06e12e410ad3f80969f30a198ff",
-    "pluginStars": "19"
+    "pluginStars": "21"
   },
   {
     "pluginName": "Salty",
