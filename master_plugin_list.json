@@ -48,7 +48,7 @@
     "pluginIcon": "https://raw.githubusercontent.com/aussig/BGS-Tally/refs/heads/develop/assets/logo_bgstally_100x67.png",
     "pluginVT": "https://www.virustotal.com/gui/url/89870149fb325d70c619888b902c8fcffce3db4450608d30028f18b9e3ea8dcd",
     "pluginHash": "2976378ab99165396f13983b1eb5789ac1bfa7a71096f4096bd0a097a17e00c4",
-    "pluginStars": "66"
+    "pluginStars": "67"
   },
   {
     "pluginName": "CarrierBoard",
@@ -718,7 +718,7 @@
     "pluginIcon": "",
     "pluginVT": "https://www.virustotal.com/gui/file/efeaa61ad917c09cfb2f9aa3d7d0fe1753506c0f205bb0625c82863c96b88801",
     "pluginHash": "efeaa61ad917c09cfb2f9aa3d7d0fe1753506c0f205bb0625c82863c96b88801",
-    "pluginStars": "0"
+    "pluginStars": "1"
   },
   {
     "pluginName": "RhinoSpotter",
