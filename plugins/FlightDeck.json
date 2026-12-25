@@ -1,0 +1,19 @@
+{
+  "pluginName": "FlightDeck",
+  "pluginVer": "1.0.0",
+  "pluginZip": "https://github.com/mvkalsbeek/edmc-flightdeck/releases/download/v1.0.0/FlightDeck-1.0.0.zip",
+  "autoUpdateEnabled": false,
+  "autoInstallEnabled": false,
+  "pluginAuthors": ["mvkalsbeek"],
+  "pluginMainLink": "https://github.com/mvkalsbeek/edmc-flightdeck",
+  "pluginLastUpdate": "2026-12-13",
+  "pluginDirName": "FlightDeck",
+  "pluginCategory": ["Exploration", "Navigation"],
+  "pluginDesc": "HUD-style dashboard over the game: exploration and exobiology values, route and fuel, station, planet and missions at a glance.",
+  "pluginLastTestedEDMC": "6.1.2",
+  "pluginRequirements": [],
+  "pluginLicense": "MIT",
+  "pluginIcon": "",
+  "pluginVT": "https://www.virustotal.com/gui/file/b02a34f7fbc30f5a56a51f36fe18c26296c8785c8069effa78a99b14d867f354",
+  "pluginHash": "b02a34f7fbc30f5a56a51f36fe18c26296c8785c8069effa78a99b14d867f354"
+}
