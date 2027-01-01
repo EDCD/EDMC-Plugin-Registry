@@ -1,12 +1,12 @@
 {
   "pluginName": "Salty",
-  "pluginVer": "1.0.0",
-  "pluginZip": "",
+  "pluginVer": "1.3.1",
+  "pluginZip": "https://github.com/Duceowen/Salty/releases/download/v1.3.1/Salty.zip",
   "autoUpdateEnabled": false,
   "autoInstallEnabled": false,
   "pluginAuthors": ["Duceowen"],
   "pluginMainLink": "https://github.com/Duceowen/Salty",
-  "pluginLastUpdate": "2026-10-15",
+  "pluginLastUpdate": "2027-01-01",
   "pluginDirName": "Salty",
   "pluginCategory": ["Social", "Utility"],
   "pluginDesc": "Chat log for Elite Dangerous: records every sent and received message, filters by channel, shows them in the EDMC main window or a larger pop-out window, and can raise on-screen notifications for incoming messages via EDMCModernOverlay. A port of the Communicator plugin from Elite Observatory Core.",
@@ -14,6 +14,6 @@
   "pluginRequirements": ["EDMCModernOverlay for optional on-screen notifications"],
   "pluginLicense": "MIT",
   "pluginIcon": "",
-  "pluginVT": "",
-  "pluginHash": ""
+  "pluginVT": "https://www.virustotal.com/gui/file/cc33d87a25cd8134334b42dab2b4abdb689b519ed4e232e9f55f34be2fb05090",
+  "pluginHash": "cc33d87a25cd8134334b42dab2b4abdb689b519ed4e232e9f55f34be2fb05090"
 }
